@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .scrolling-text {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+        /*.scrolling-text span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scroll-left 12s linear infinite;
+        }
+        @keyframes scroll-left {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        } */
+        .iframe-borderless {
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <div class="scrolling-text"><marquee scrollamount="20" bgcolor="black" behaviour="alternate">🎂🎂HAPPY BIRTHDAY REKHA🎂🎂HAPPY BIRTHDAY REKHA🎂🎂HAPPY BIRTHDAY REKHA🎂🎂</marquee></div>
+    </header>
+    <section>
+        <nav>
+            <div class="nav-item"><a target="preview" href="home.html">Home</a></div>
+            <div class="nav-item"><a target="preview" href="photo.html">Photo</a></div>
+            <div class="nav-item"><a target="preview" href="video.html">Video</a></div>
+            <div class="nav-item"><a target="preview" href="family.html">Family</a></div>
+            <div class="nav-item"><a target="preview" href="closefriend.html">CloseFriend</a></div>
+            <div class="nav-item"><a target="preview" href="memory.html">Memory</a></div>
+        </nav>
+        <main>
+            <div id="first">
+                <div second>
+                    <iframe name="preview" src="home.html" class="iframe-borderless" title="Birthday Home Preview"></iframe>
+                </div>
+            </div>
+        </main>
+    </section>
+</body>
+</html>
